@@ -106,17 +106,6 @@
     },
     "rich_text_L8zBVX": {
       "type": "rich-text",
-      "blocks": {
-        "text_bRnyD7": {
-          "type": "text",
-          "settings": {
-            "text": "<p>While we're on leave,<br/>orders placed during <strong>8 - 26 May</strong> will be dispatched on <strong>27 May</strong>.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "text_bRnyD7"
-      ],
       "disabled": true,
       "settings": {
         "desktop_content_position": "center",
