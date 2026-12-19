@@ -24,6 +24,7 @@
         },
         "announcement_37aPih": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "Orders placed during 3 - 12 April will be dispatched on 13 April",
             "link": ""
